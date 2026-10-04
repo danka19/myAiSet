@@ -8,7 +8,7 @@ These apply in every code repository unless the project's `AGENTS.md` overrides 
 - Language: project documentation in English; user-facing replies in Russian unless asked otherwise.
 - Quality, thoughtful design, safety, and architecture matter more than the fastest implementation.
 - Workflow skills are global in `~/.codex/skills` (`phase-planner`, `phase-step-runner`, `phase-full-runner`, `phase-change-intake`, `architecture-planner`, `openspec-*`, `handoff-to-claude`, `session-report`, `doc-sync-audit`, `project-starter-kit`). Never copy them into repositories; project-specific deltas go into the project `AGENTS.md`.
-- End-of-session reports follow the `session-report` skill (short mode for bounded tasks, full mode for phase/architecture work).
+- Only final reports on completed technical tasks follow the `session-report` skill (short mode for bounded tasks, full mode for phase/architecture work). Do not apply its report format or next-step recommendation rules to ordinary conversation, explanations, clarifying questions, or interim status updates.
 - Commit intentional changes at the end of every work session; never leave large uncommitted diffs across sessions.
 - Secrets live only in local ignored files (`.env.local`, `~/.codex/secrets/`); never in `config.toml`, repositories, or documentation.
 - New projects and folders use kebab-case names without spaces or non-ASCII characters.

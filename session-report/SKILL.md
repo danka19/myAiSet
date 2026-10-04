@@ -1,9 +1,11 @@
 ---
 name: session-report
-description: "Report completed work or session status in the user standard format, with a short plan and a model and reasoning recommendation for each next step. Scale detail to the task; skip factual conversation without performed work."
+description: "Use only when preparing a final report on a completed technical task. Exclude ordinary conversation, explanations, clarifying questions, and interim status updates. In that final report, use the user standard format and recommend a model and reasoning effort for each useful next step."
 ---
 
 # Session Report
+
+Apply this skill only when preparing the final report on a completed technical task. Do not apply its report format or next-step recommendation rules to ordinary conversation, explanations, clarifying questions, or interim status updates.
 
 Write user-facing reports in Russian unless requested otherwise. Lead with the outcome and scale detail to the work. The user should understand the result without opening supporting files.
 
