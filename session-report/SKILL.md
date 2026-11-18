@@ -42,24 +42,7 @@ Use this compact Russian format (translate when another report language is reque
 
 > **Следующий шаг:** реализовать согласованную функцию и проверить результат.
 > **Короткий план:** сверить входные условия → внести изменение → выполнить фокусную проверку и зафиксировать результат.
-> **Рекомендуемая модель:** GPT-6 Sol · Medium — понятная реализация с проверкой логики.
+> **Рекомендуемая модель:** GPT-6.2 Sol · Medium — понятная реализация с проверкой логики.
 > **Способ выполнения:** текущая сессия — работа связана с уже загруженным контекстом. Для субагента или дочерней сессии указать причину и запросить согласие, если оно ещё не дано.
 
-Select the lightest model and effort that can reliably handle the specific task. Respect explicit user model choices and actual availability. This is a recommendation for the next step, not an instruction to switch the current model or spawn agents.
-
-The user's accepted routing baseline (2026-09-24):
-
-| Next-step workload | Starting recommendation |
-| --- | --- |
-| Small edits, extraction, structured summaries, clear repeatable work | GPT-6 Luna · Low–High, scaled to task difficulty |
-| Implement an agreed feature, investigate an ordinary bug, everyday analysis | GPT-6 Sol · Medium |
-| Serious review, complex logic, careful verification | GPT-6 Sol · High / Xhigh |
-| Architecture, systemic failure analysis, ambiguous work across subsystems | GPT-6 Astra · Low (Light) / Medium |
-| Exceptionally difficult work with many constraints | GPT-6 Astra · Xhigh / Max |
-| Large task with meaningful independent workstreams | Ultra on a supported model, only with a concrete parallelism benefit |
-
-Choose one specific starting effort in the report rather than copying a range. Max prioritizes deeper reasoning on a task; Ultra uses subagents for independent work and is not merely a higher single-agent effort. GPT-6 Luna supports up to Max, not Ultra. Most steps do not need Max or Ultra.
-
-For an established GPT-5.6 workflow or when GPT-6 is unavailable, retain the appropriate available tier: Sol for complex work, Terra for balanced work, Luna for focused repeatable work. Do not treat the same tier name or effort across generations as equivalent. Recommend Max or Ultra only when their extra work is justified; do not invent fixed token budgets, time estimates, or guaranteed savings.
-
-This table is a dated baseline, not a permanent model catalog. If availability or model guidance has changed, use current session metadata and, when necessary, `openai-docs` with [OpenAI model selection](https://developers.openai.com/api/docs/guides/model-selection) and [Codex models](https://learn.chatgpt.com/docs/models) to update the recommendation. Routine reports do not need a fresh model survey when the existing guidance is sufficient.
+When a useful AI-executable next step exists, use the shared [Codex model selection guide](../using-superpowers/references/codex-model-selection.md). Recommend one available model and one supported starting effort with a task-specific reason. If recommending a fixed subagent profile, use its effective settings when known. Respect the user's explicit choice and the capabilities of the proposed execution environment.

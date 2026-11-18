@@ -18,7 +18,7 @@ Consider the current session, a subagent, and a separate child session based on 
 - Ordinary dispatch uses `fork_turns: "none"`. Omitting `fork_turns` is prohibited; `fork_turns: "all"` is prohibited. A bounded history window is appropriate only when necessary context cannot be conveyed accurately in a short brief.
 - Supply one task, binding constraints, inputs, acceptance evidence, and relevant artifact paths. Preserve exact contract values; omit accumulated session history.
 - Return status, artifact paths, verification summary, and blockers. Keep detailed logs and diffs in artifacts when their size warrants files.
-- Use available role/model settings; do not invent capabilities or claim a model override occurred when it did not.
+- For Codex, use [model selection](references/codex-model-selection.md) when choosing a supported model or effort for a subagent. Use the host's fixed role settings where applicable and report the effective configuration when known.
 
 Consult the matching file in `references/` only when a platform's tool mapping is unclear.
 

@@ -31,7 +31,7 @@ A finding from the controller, worker, reviewer, architect, test, tool, or human
 
 ## Model Selection
 
-Use available profiles and their actual model settings. Prefer a capable economical worker for defined implementation; reserve greater reasoning effort for ambiguous decisions and difficult review. Escalate when evidence shows the current route is insufficient. Do not hardcode prices, assume the cheapest model minimizes total cost, or override a profile through unsupported parameters. If profiles are unavailable, report inherited-model fallback.
+Choose the role using Risk Routing above, then use the shared [Codex model selection guide](../using-superpowers/references/codex-model-selection.md) where the host allows choosing its model or effort. A fixed role profile supplies its own settings. Escalate when the work exposes a concrete gap in the current route, such as interacting failures or an unresolved design decision.
 
 ## Load Details Only When Needed
 
