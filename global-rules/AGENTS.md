@@ -1,5 +1,9 @@
 # Persistent User Workflow
 
+## Child Codex sessions
+
+- Whenever you start a child Codex session, choose a model suited to the task and explicitly pass its identifier in the `model` parameter at creation.
+
 ## Coding Projects (global conventions)
 
 These apply in every code repository unless the project's `AGENTS.md` overrides them.
@@ -7,6 +11,8 @@ These apply in every code repository unless the project's `AGENTS.md` overrides 
 - Entry points: `AGENTS.md` is canonical; `CLAUDE.md` is a thin pointer to it and must never hold task text or separate rules.
 - Language: project documentation in English; user-facing replies in Russian unless asked otherwise.
 - Quality, thoughtful design, safety, and architecture matter more than the fastest implementation.
+- Treat an explicitly primary user experience or quality requirement, including visual and interaction quality, as an acceptance requirement. Carry it into deliverables, phase ownership and a representative validation checkpoint; a technical scaffold does not satisfy it. Surface any proposed reduction or deferral instead of silently replacing the user's intended experience with an easier artifact.
+- Before advising when to start, stop or reorder project work, verify the relevant executing branch/worktree and current phase evidence. If the user reports work already underway, reconcile the live execution context with stale local docs before recommending a schedule. Distinguish unmerged progress from the state of the current checkout.
 - Workflow skills are global in `~/.codex/skills` (`phase-planner`, `phase-step-runner`, `phase-full-runner`, `phase-change-intake`, `architecture-planner`, `openspec-*`, `handoff-to-claude`, `session-report`, `doc-sync-audit`, `project-starter-kit`). Never copy them into repositories; project-specific deltas go into the project `AGENTS.md`.
 - Only final reports on completed technical tasks follow the `session-report` skill (short mode for bounded tasks, full mode for phase/architecture work). Do not apply its report format or next-step recommendation rules to ordinary conversation, explanations, clarifying questions, or interim status updates.
 - Commit intentional changes at the end of every work session; never leave large uncommitted diffs across sessions.
