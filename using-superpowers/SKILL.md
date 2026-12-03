@@ -24,6 +24,8 @@ Consult the matching file in `references/` only when a platform's tool mapping i
 
 ## Child Session Coordination
 
+For an ongoing orchestrator chat use [development-orchestrator](../development-orchestrator/SKILL.md). For a checked transfer or new-chat startup use [session-handoff](../session-handoff/SKILL.md).
+
 Use a separate child session when work needs its own durable history, independent continuation, separate user discussion, or a different supported environment. Complexity or choosing another model alone is insufficient. Create and message sessions only within user agreement and the host's tool requirements; agreement to coordinate must cover follow-up messages needed for the task. Delegation preserves the original scope and permissions.
 
 - Before dispatch, record the goal, binding decisions, permitted actions, relevant inputs, acceptance checks, stop conditions, artifact location, and report format. Use the minimum sufficient number of executors and parallelize independent work. Assign one owner to shared state documents; isolate concurrent writers.
