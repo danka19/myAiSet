@@ -20,6 +20,8 @@ Supply the reviewer with:
 - Keep the handoff neutral. Include observed results and limitations and leave the verdict to the reviewer. For domain outcomes, ask what changes when a representative input, object, or data variant changes under the same rule. Where feasible, check that expected differences arise from shared behavior and its owning configuration.
 - The desired review scope and a report artifact path for substantial findings.
 
+When independent test design is authorized and useful, give the test designer the primary requirements and only the context needed to derive scenarios independently. Give a reviewer of the checklist or implementation the distinct question to answer and the version to inspect. The coordinator links material findings to a test, plan correction, or reasoned decision.
+
 Use [code-reviewer.md](code-reviewer.md) with an available reviewer profile and the bounded dispatch contract. Keep the reviewed snapshot unchanged until the verdict. Reviewers inspect code independently; the implementer's rationale does not determine severity.
 
 ## Findings

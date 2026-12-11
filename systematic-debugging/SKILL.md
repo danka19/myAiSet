@@ -17,6 +17,8 @@ After repeated failed hypotheses, reassess assumptions, environment, and boundar
 
 If the user excludes testing, use permitted inspection, label the cause/fix confidence accurately, and state that runtime behavior remains unverified. Do not claim an environment failure was fixed by an unrelated code change.
 
+For an external API failure, record the environment, HTTP method, path, status, and a safe response excerpt. Where authorized, compare with a control request that isolates the suspected cause. Prefer read-only probes when sufficient. A status code alone does not establish whether the mismatch is in the route, resource, authorization, or environment.
+
 Read only the relevant supporting technique:
 - [root-cause-tracing.md](root-cause-tracing.md): locate the origin of a bad value.
 - [condition-based-waiting.md](condition-based-waiting.md): investigate asynchronous timing.

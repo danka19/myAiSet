@@ -16,6 +16,7 @@ Reuse evidence for the same artifact snapshot and relevant environment. Re-run a
 ## Behavioral coverage
 
 - Derive cases from the expected behavior and the change, including normal success, supported variations, alternate successful outcomes, invalid or missing input, and relevant boundaries. For each negative case, verify both the expected error or fallback and any state that must be preserved.
+- For expected anomalies in processing workflows, check the disposition of each affected unit, preserved state and valid work, the visible reason, and what permits a retry or recovery. Equal row totals do not establish correct matching when identity matters.
 - Where the workflow can fail, repeat, or be interrupted, consider dependency failure, partial completion, cancellation, restart, duplicate actions, retries, and concurrency. Include pre-existing data and environment differences when the changed behavior depends on them.
 - Choose the largest useful set of distinct cases within the authorized scope. Group equivalent inputs and use boundaries and representative variations rather than a Cartesian product. Prioritize critical risks under constraints. Reuse the suite, add focused regression tests when existing tests would miss changed behavior, and use other verification methods when they better match the risk.
 - In substantive work, validate the primary outcome and at least one meaningful contrasting outcome at the first working slice when both apply. At delivery, report which relevant cases passed, the evidence type and any significant cases still open.
