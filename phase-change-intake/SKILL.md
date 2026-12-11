@@ -21,6 +21,7 @@ Phase intake preserves the relationship between planning and specs: phases decid
 4. Choose exactly one routing decision: `adopt_now`, `queue_current_phase`, `create_openspec_change`, `defer`, or `reject`.
 5. Interrupt active work only when the idea affects data loss risk, security/privacy, remote deployment, accepted requirements, data contracts, architecture correctness, or the human explicitly says to stop/switch.
 6. Persist the decision in the smallest durable place: OpenSpec specs/changes, the relevant phase plan `Change Intake` section, `docs/CURRENT_PROJECT_AUDIT.md`, `docs/CONTEXT.md`, or `docs/AI_STEP_VERIFICATION_CHECKLIST.md`.
+   For an accepted behavior correction, record the observable old and new outcomes and the smallest check that distinguishes them.
 7. If the idea changes product behavior, acceptance criteria, implementation tasks, or data contracts, update or create the relevant OpenSpec artifact before treating the phase plan as current.
 8. Assign exactly one primary roadmap phase when creating or re-scoping a capability spec/change, update the matching inverse table row, and run `roadmap-openspec-validator`. Related phases may express cross-phase impact but never replace the primary owner.
 9. If the human answers several intake questions, record each answer as soon as it becomes durable instead of waiting for the whole intake conversation to finish.

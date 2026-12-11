@@ -17,6 +17,7 @@ Supply the reviewer with:
 - Requirements and binding constraints, including exact contract values.
 - The immutable `BASE..HEAD` diff/package and relevant file paths.
 - Evidence already collected, skipped checks, and known limitations.
+- Keep the handoff neutral. Include observed results and limitations and leave the verdict to the reviewer. For domain outcomes, ask what changes when a representative input, object, or data variant changes under the same rule. Where feasible, check that expected differences arise from shared behavior and its owning configuration.
 - The desired review scope and a report artifact path for substantial findings.
 
 Use [code-reviewer.md](code-reviewer.md) with an available reviewer profile and the bounded dispatch contract. Keep the reviewed snapshot unchanged until the verdict. Reviewers inspect code independently; the implementer's rationale does not determine severity.

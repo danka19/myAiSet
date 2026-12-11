@@ -13,6 +13,7 @@ Use for an unresolved architecture decision or a requested architecture plan. Re
 2. Search existing code, tests, and docs for related concepts.
 3. Identify raw facts, accepted human decisions, open decisions, constraints, risks, and explicitly primary user outcomes. Before timing or sequencing advice, locate relevant active execution, including another branch/worktree when applicable; distinguish its evidence from an older planning snapshot.
 4. Propose the smallest architecture that supports the next validated user-valued workflow, including the experience and quality the user identified as essential. Minimizing implementation effort does not authorize replacing that outcome with a simpler technical demonstration.
+   When timing is a deciding constraint, compare feasible options against remaining time and reserve for verification and handoff. Label effort estimates and state what a first runnable slice must demonstrate before committing.
 5. Separate accepted decisions from options and unresolved questions.
 6. Update durable docs when the plan changes architecture, setup, operations, security, roadmap status, or data contracts.
 
