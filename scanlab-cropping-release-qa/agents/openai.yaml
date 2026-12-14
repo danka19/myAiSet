@@ -1,0 +1,4 @@
+interface:
+  display_name: "ScanLab Cropping Release QA"
+  short_description: "Stress-test Windows releases and hotfixes"
+  default_prompt: "Use $scanlab-cropping-release-qa to test the selected Windows candidate and report release blockers."
