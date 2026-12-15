@@ -22,6 +22,8 @@ The orchestrator owns scope, interfaces, sequencing, evidence, ordinary-use chec
 
 ## Plan execution waves
 
+Choose the coordinator and executors separately. For Dana's chaos-testing workflow use Astra for the audit orchestrator. Follow the requested worker model independently, including Sol for the parallel investigators when specified. Verify the actual coordinator model before activation. If the user requests a replacement, stop the outgoing team's work, retain partial evidence, verify quiescence and transfer the scope to the new session.
+
 Draw dependencies around the rule and write set. Two tasks may run concurrently when they can start from the same verified revision and neither changes assumptions or resources the other needs. Shared read-only evidence is fine. If both need the same writer, publish the contract first or serialize the conflicting slices. For example, parallelize independent evidence collection for rendering and recovery, sequence a receipt schema change before its dependent adapters, then test them together.
 
 Use [the assignment and return formats](references/assignments.md) for each meaningful packet. State which tasks can start together, which wait, why, and the integration and rollback order. Choose the smallest useful team.
