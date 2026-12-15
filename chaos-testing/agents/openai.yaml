@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chaos Testing"
+  short_description: "Stress workflows, interrupt operations and verify recovery"
+  default_prompt: "Use $chaos-testing to exercise this application across workflows on disposable data and show reproducible failures."
