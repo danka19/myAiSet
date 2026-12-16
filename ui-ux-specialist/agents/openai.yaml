@@ -1,0 +1,5 @@
+interface:
+  display_name: "UI/UX Specialist"
+  short_description: "Рекомендации и независимое ревью интерфейсов"
+  default_prompt: "Используй $ui-ux-specialist для проектирования или ревью этого интерфейса."
+

@@ -17,8 +17,15 @@ Use GPT-6.1 Sol or GPT-6 Sol for the Sol route when 6.2 Sol is unavailable or th
 ## Dispatch and escalation
 
 - For authorized delegation, choose the role from the applicable workflow before choosing a model. A fixed role profile owns its model and effort. With configurable roles, apply the table only to overrides the current host actually supports. If dispatch inherits settings, record inheritance and report the effective model only when confirmed. A model available in the interactive picker or API may be unavailable as a subagent override.
-- Give the executor the objective, pertinent files or evidence, binding constraints, and acceptance checks. Increase effort for a bounded task that needs deeper reasoning. Move from Sol to Astra when the work exposes cross-system ambiguity or a consequential decision. Evaluate total time, usage, and rework through acceptance.
+- For a configurable Codex subagent, pass both `model` and `reasoning_effort` when the spawn tool supports them, using `fork_turns: "none"` where that field is available. A model-only override can resolve to a different effort. For fixed profiles, use the role's settings. Verify the launched agent's model and effort in runtime metadata or its first recorded turn when available. Give the executor the objective, pertinent files or evidence, binding constraints, and acceptance checks. Increase effort for a bounded task that needs deeper reasoning. Move from Sol to Astra when the work exposes cross-system ambiguity or a consequential decision. Evaluate total time, usage, and rework through acceptance.
 - Choose Ultra only when supported and authorized and when useful independent parts justify parallel agents. Max deepens single-agent reasoning. Fast and Ultrafast are speed modes with higher usage rates. [Prompting GPT-6.2 in Codex](https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra) · [Speed modes](https://learn.chatgpt.com/docs/agent-configuration/speed)
+
+### Separate Codex chats
+
+- Choose from the workload table before calling the launch tool. An agreed implementation or bounded investigation starts at Sol medium. Use Astra high only when the task itself involves a consequential architecture decision or difficult cross-system reasoning.
+- In Codex Desktop, check the current `create_thread` schema. When it requires the user to request a specific model, pass `model` only if that requirement is met. With an allowed explicit model, pass the appropriate `thinking` as well. Otherwise, leave both fields unset to use the app's defaults, unless the user explicitly requested an effort. The local CLI config and parent chat settings do not establish the effective Desktop default.
+- If the destination is already known to default to an unsuitable model or effort, surface the mismatch before launching and recommend the specific pair for the task. Use `fork_thread` only when preserving history is needed. Its current schema has no model or effort fields.
+- Verify the configured pair with `read_thread` once the new chat has a real ID. Report any mismatch with the recommended or requested settings. For a correction, reuse the existing chat through an authorized follow-up with supported overrides. Never create a duplicate merely to correct the model.
 
 ## Cost and token use
 
