@@ -15,6 +15,8 @@ Make substantial audits reproducible. Ordinary factual answers, focused verifica
 
 The audit owns observations. Specifications own proposed behavior; roadmap files own ordering; current-state docs own status. Link between them rather than copying every finding into each document.
 
+When auditing a claimed reduction in manual review, compare the same input cohort before and after. Report the denominator, units newly routed to review and units released from review. Check a sample of released units against their original evidence to detect errors that disappeared from the queue. Distinguish changes in queue size or correctness from staff time saved, which requires a time measurement.
+
 Ask about remediation only when a real next decision is needed. Do not append a mandatory permission question to every report, repeat an approval already given, or create competing plans and task lists.
 
 If tests/evaluations are excluded, use permitted inspection and state the evidence limit. Do not relabel a proposed optimization as a measured improvement.

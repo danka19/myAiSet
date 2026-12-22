@@ -23,6 +23,7 @@ Reuse evidence for the same artifact snapshot and relevant environment. Re-run a
 
 ## Completion
 
+- For a request to open or launch an application, inspect the window or tab actually presented to the user and identify the requested screen. If reporting an integrated feature, reach it from the main application's normal entry point. Report a separately launched component or a successful health check at the level actually observed.
 - Check that the requested deliverable exists and the intentional diff matches the scope.
 - For a bugfix, establish the relevant failure/reproduction and evidence that it is resolved when testing is authorized.
 - Report what was actually checked and any remaining limitation. A subagent's completion message is not proof of the work product; inspect its evidence and changed artifacts.
