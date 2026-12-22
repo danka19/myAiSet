@@ -1,11 +1,11 @@
 ---
 name: session-closeout
-description: Close specified Codex chats by preserving original conversation and archiving them, and periodically improve agent workflows from batches of five closed sessions.
+description: Close Codex chats on request or after an orchestrator transfers completed work; preserve original conversation, archive the chat, and review every five closed sessions.
 ---
 
 # Session closeout
 
-Use when the user requests closing specified sessions. Closing includes archiving the specified chats, never deleting them. Identify targets unambiguously and do not close active sessions. Do not infer authorization to archive other sessions. Treat archiving as the last step for each chat, after a complete, verified export.
+Use when the user requests closing a chat, including the current chat, or when an orchestrator closes a completed session after transfer under the global workflow. Closing includes archiving, never deleting. Identify targets unambiguously. Do not close another actively working session; for the current chat, finish the requested work and report before attempting archive as the terminal action. If the host cannot archive the current running chat or preserve its final reply, use a separate authorized coordinator or report the limitation; never claim success without readback. Do not infer authorization to archive unrelated sessions. Treat archiving as the last step for each chat, after a complete, verified export.
 
 ## Preserve
 
@@ -17,7 +17,7 @@ Archive only the exact verified target using the app's archive tool and verify i
 
 ## Five-session reviews
 
-Maintain an idempotent local ledger in `C:/Users/danoc/.codex/session-closeout/` keyed by unique thread ID. Once five verified conversation files are unreviewed, perform a review automatically in the current execution, whether or not archive operations succeeded; for more than five, process successive batches of five, leaving the remainder pending. Persist a batch claim and result so interruptions and retries cannot silently double count or skip records. Do not claim background scheduling or unattended runs: the review occurs when the skill runs and the threshold is reached.
+Maintain an idempotent local ledger in `C:/Users/danoc/.codex/session-closeout/` keyed by unique thread ID. Once five verified, archived sessions are unreviewed, perform a review automatically in the current execution; for more than five, process successive batches of five, leaving the remainder pending. A verified export whose archive failed is pending closeout, not counted. Persist a batch claim and result so interruptions and retries cannot silently double count or skip records. Do not claim background scheduling or unattended runs: the review occurs when the skill runs and the threshold is reached. A user interface archive action alone does not invoke this skill; do not claim otherwise without a verified host integration.
 
 Read all five original conversations and enough related evidence to distinguish user corrections, actual failures, successes and unresolved claims. Cite thread IDs and message IDs or source locations. Identify recurring root causes and optimizations, but do not generalize a project-specific choice into a global rule without evidence. Check existing global AGENTS.md and relevant skill instructions and their owning repositories before changing them; prefer the narrowest existing owner. Respect explicit owner decisions and higher-priority instructions. For evidence-backed improvements within the user's authorization, implement, validate, review the diff, and commit only the intentional changes in each owning Git repository. Do not commit transcripts, secrets, unrelated dirty files or invent a repository for a non-Git file. If no justified change exists, record why; if commit is unavailable, report it precisely. Reports should identify evidence, changed files, checks, commit IDs, and unresolved issues. Save batch reports locally beside the ledger without secrets; update the ledger only after each batch result is durable.
 
