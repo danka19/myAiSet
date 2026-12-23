@@ -19,6 +19,8 @@ Delegation inputs can be XML-escaped in the recipient rollout. When escape seque
 
 Local rollout files may be compressed or split across several files. Read all applicable parts with a verified decoder without modifying the originals; do not interpret compressed bytes as text or treat an unreadable part as absent. Some assistant messages appear in the app from an asynchronous message tool rather than an ordinary assistant message: match their original content and ID to that tool's input. If either source contains irrecoverably corrupted text, or the app and source differ without a verified explanation, leave the chat open rather than claiming a complete export.
 
+An asynchronous question can likewise appear as an assistant message rather than a normal message item. Preserve the displayed question and choices along with the original structured question and its source call ID; verify the displayed rendering against those arguments. A preselected option is not an answer unless the user actually submitted it.
+
 Store one UTF-8 file per session under `C:/Users/danoc/.codex/session-closeout/records/`, outside repositories and Obsidian. Use the thread ID as filename. Verify file readback against source message counts and text, and preserve source IDs. Record archival status separately. Re-running must not duplicate an export, count or archive; if an existing file differs from a changed source, preserve both revisions and count the thread once. Do not commit private transcripts.
 
 Archive only the exact verified target using the app's archive tool and verify its archived state. Record success or failure; if no archive tool or verification is available, leave it open and report. Pinning does not imply permission to keep a specified session open.
